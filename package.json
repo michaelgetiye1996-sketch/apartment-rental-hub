@@ -1,0 +1,23 @@
+{
+  "name": "apartment-rental-hub",
+  "version": "1.0.0",
+  "description": "Apartment rental website with Azure Blob Storage integration",
+  "main": "index.html",
+  "scripts": {
+    "start": "http-server -p 8080 -c-1",
+    "dev": "http-server -p 8080 -c-1 -o",
+    "serve": "http-server -p 8080 -c-1"
+  },
+  "dependencies": {
+    "http-server": "^14.1.1"
+  },
+  "keywords": [
+    "apartment",
+    "rental",
+    "azure",
+    "blob-storage",
+    "real-estate"
+  ],
+  "author": "Your Husband",
+  "license": "MIT"
+}
